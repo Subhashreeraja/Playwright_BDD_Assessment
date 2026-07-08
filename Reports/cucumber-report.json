@@ -1,0 +1,208 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "user-login-into-the-demo-web-shop-application;login-with-valid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 13,
+        "name": "Login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 210454799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User launches the Demo Web Shop application",
+            "match": {
+              "location": "src\\test\\steps\\registerSteps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2561417600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User clicks the Login link",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 476004100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "User enters \"subhashreerajait@gmail.com\" and \"Subha@123\"",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 40986299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "User clicks the Login button",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 968442500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "User should see \"Valid\"",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 25287299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 32811600
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "user-login-into-the-demo-web-shop-application",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "User Login into the Demo Web Shop application",
+    "tags": [],
+    "uri": "src\\test\\features\\Login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "user-register-in-the-demo-web-shop-application;register-a-new-user",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Register a new user",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 120236599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User launches the Demo Web Shop application",
+            "match": {
+              "location": "src\\test\\steps\\registerSteps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2747649000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "User clicks the Register link",
+            "match": {
+              "location": "src\\test\\steps\\registerSteps.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 535358599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "User enters registration details from the CSV file",
+            "match": {
+              "location": "src\\test\\steps\\registerSteps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93150099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "User clicks the Register button",
+            "match": {
+              "location": "src\\test\\steps\\registerSteps.ts:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 942051900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "Registration should be successful",
+            "match": {
+              "location": "src\\test\\steps\\registerSteps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31498400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 28112399
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "user-register-in-the-demo-web-shop-application",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "User Register in the Demo Web Shop application",
+    "tags": [],
+    "uri": "src\\test\\features\\Register.feature"
+  }
+]
