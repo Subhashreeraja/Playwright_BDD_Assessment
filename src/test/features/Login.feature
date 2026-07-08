@@ -11,3 +11,4 @@ Feature: User Login into the Demo Web Shop application
     Examples:
       | email                         | password   | result |
       | subhashreerajait@gmail.com    | Subha@123  | Valid  |
+      |tst@gmail.com                  | sdfgh      | Invalid|

@@ -14,7 +14,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 210454799
+              "duration": 313530200
             }
           },
           {
@@ -27,7 +27,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2561417600
+              "duration": 2957706399
             }
           },
           {
@@ -40,7 +40,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 476004100
+              "duration": 622815699
             }
           },
           {
@@ -53,7 +53,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 40986299
+              "duration": 111882100
             }
           },
           {
@@ -66,7 +66,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 968442500
+              "duration": 773896899
             }
           },
           {
@@ -79,7 +79,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 25287299
+              "duration": 62929299
             }
           },
           {
@@ -87,7 +87,99 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 32811600
+              "duration": 80388299
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "user-login-into-the-demo-web-shop-application;login-with-valid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 14,
+        "name": "Login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 321906099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User launches the Demo Web Shop application",
+            "match": {
+              "location": "src\\test\\steps\\registerSteps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2932702800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User clicks the Login link",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 481376200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "User enters \"tst@gmail.com\" and \"sdfgh\"",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 105036299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "User clicks the Login button",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 586857400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "User should see \"Invalid\"",
+            "match": {
+              "location": "src\\test\\steps\\loginSteps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 507400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 108000500
             }
           }
         ],
@@ -117,7 +209,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 120236599
+              "duration": 307658900
             }
           },
           {
@@ -130,7 +222,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2747649000
+              "duration": 3423283900
             }
           },
           {
@@ -143,7 +235,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 535358599
+              "duration": 629593799
             }
           },
           {
@@ -156,7 +248,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 93150099
+              "duration": 224628199
             }
           },
           {
@@ -169,7 +261,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 942051900
+              "duration": 991146199
             }
           },
           {
@@ -182,7 +274,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 31498400
+              "duration": 81941500
             }
           },
           {
@@ -190,7 +282,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 28112399
+              "duration": 50618200
             }
           }
         ],
